@@ -13,6 +13,10 @@ zero failures, errors or skips using Python 3.12.13, Pydantic 2.14.1 and pytest 
 Its public synthetic matrix passed 24/24 cases, with four CLI journeys passing on
 the host and in a network-disabled Linux container. Imports, package/CLI execution,
 schema export, evidence verification and private/shareable workflows have run.
+A later full-tree rerun on 2026-11-28 (Windows/OneDrive checkout, no Docker) passed 1,797
+tests, including the public-ssh inspect-and-verify journey; 16 failed and 200 errored,
+mostly reviewer harnesses that need their own environment variables, and one receiver
+module did not collect because of a byte-pin mismatch.
 Dependencies are pinned in `pyproject.toml` and `uv.lock`.
 
 These are development checks, not an independently sealed accuracy benchmark or
